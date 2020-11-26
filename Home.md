@@ -23,6 +23,11 @@ Este trabajo corresponde a un videojuego al estilo de "Super Smash Bros." donde 
 
 ***
 ### d.1 Árboles
+Los árboles son una de las estructuras de datos no lineales más utilizada. Sirve para representar estructuras de información jerárquicas y direcciones o etiquetas de una manera organizada.
+Las partes que lo corresponden son: raíz, nodos, nodos hijos, nodos padres, nodo hermano, hojas y ramas.
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/nodospadrehijohermano.png]]
+
 #### d.1.1 BST
 #### d.1.2 AVL
 #### d.1.3 Splay
