@@ -38,7 +38,7 @@ Ventajas:
 Desventaja:
 *Ineficiencia de tiempo y memoria.
 Una de las funciones más importantes en los árboles BST es el proceso de inserción ya que por medio de esta se debe cumplir con el principio de los BST. En Build-A-Tree se realizar la inserción a través de una función recursiva de la siguiente manera.
-    void insertBST(int key){
+    `void insertBST(int key){
         root=insertRecursive(root,key);
     }
     Node insertRecursive(Node root,int key){
@@ -54,7 +54,7 @@ Una de las funciones más importantes en los árboles BST es el proceso de inser
             root.right=insertRecursive(root.right, key);
         // return pointer
         return root;
-    }
+    }`
 #### d.1.2 AVL
 #### d.1.3 Splay
 #### d.1.4 BTree
