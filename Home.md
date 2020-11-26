@@ -31,6 +31,30 @@ Las partes que lo corresponden son: raíz, nodos, nodos hijos, nodos padres, nod
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/nodospadrehijohermano.png]]
 
 #### d.1.1 BST
+El BST es un árbol binario que cumple que el subárbol izquierdo de cualquier nodo (si no está vacío) contiene valores menores que el que contiene dicho nodo, y el subárbol derecho (si no está vacío) contiene valores mayores.
+Ventajas:
+*Simplicidad de comprensión y gran potencia
+*Acelera el proceso de búsqueda 
+Desventaja:
+*Ineficiencia de tiempo y memoria.
+Una de las funciones más importantes en los árboles BST es el proceso de inserción ya que por medio de esta se debe cumplir con el principio de los BST. En Build-A-Tree se realizar la inserción a través de una función recursiva de la siguiente manera.
+`    void insertBST(int key){
+        root=insertRecursive(root,key);
+    }
+    Node insertRecursive(Node root,int key){
+        //tree is empty
+        if (root==null){
+            root=new Node(key);
+            return root;
+        }
+        //Traverse Tree
+        if (key<root.key)     //insert in the left subtree
+            root.left=insertRecursive(root.left, key);
+        else if (key>root.key)    //insert in the right subtree
+            root.right=insertRecursive(root.right, key);
+        // return pointer
+        return root;
+    }`
 #### d.1.2 AVL
 #### d.1.3 Splay
 #### d.1.4 BTree
