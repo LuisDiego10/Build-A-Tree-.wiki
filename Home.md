@@ -22,7 +22,11 @@ Este trabajo corresponde a un videojuego al estilo de "Super Smash Bros." donde 
 ## d. Descripción de las estructuras de datos desarrolladas.
 
 ***
-
+### d.1 Árboles
+#### d.1.1 BST
+#### d.1.2 AVL
+#### d.1.3 Splay
+#### d.1.4 BTree
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 
