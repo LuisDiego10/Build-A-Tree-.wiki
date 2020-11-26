@@ -32,11 +32,14 @@ Las partes que lo corresponden son: raíz, nodos, nodos hijos, nodos padres, nod
 
 #### d.1.1 BST
 El BST es un árbol binario que cumple que el subárbol izquierdo de cualquier nodo (si no está vacío) contiene valores menores que el que contiene dicho nodo, y el subárbol derecho (si no está vacío) contiene valores mayores.
+
 Ventajas:
 *Simplicidad de comprensión y gran potencia
 *Acelera el proceso de búsqueda 
+
 Desventaja:
 *Ineficiencia de tiempo y memoria.
+
 Una de las funciones más importantes en los árboles BST es el proceso de inserción ya que por medio de esta se debe cumplir con el principio de los BST. En Build-A-Tree se realizar la inserción a través de una función recursiva de la siguiente manera.
     `void insertBST(int key){
         root=insertRecursive(root,key);
@@ -55,12 +58,30 @@ Una de las funciones más importantes en los árboles BST es el proceso de inser
         // return pointer
         return root;
     }`
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+
 #### d.1.2 AVL
 El árbol AVL es un árbol binario de búsqueda que satisface la condición de estar balanceado.
-* Por ser un Árbol Binario de Búsqueda respeta la propiedad de orden en todos sus nodos, es decir, todas las claves en su subárbol izquierdo son menores que la clave del nodo y todas las claves en el subárbol derecho son mayores.
-* La propiedad de balanceo dice que para cada nodo del árbol, la diferencia de altura entre el subárbol izquierdo y el subárbol derecho es a lo sumo 1
+1. Por ser un Árbol Binario de Búsqueda respeta la propiedad de orden en todos sus nodos, es decir, todas las claves en su subárbol izquierdo son menores que la clave del nodo y todas las claves en el subárbol derecho son mayores.
+2. La propiedad de balanceo dice que para cada nodo del árbol, la diferencia de altura entre el subárbol izquierdo y el subárbol derecho es a lo sumo 
 
+Ventajas:
+*Al estar equilibrado permite completar tareas de búsqueda con mayor rapidez y de forma fiable.
+
+Desventajas:
+* Algunas tareas como la inserción y eliminación son lentas.
+
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+
+El AVL al ser un árbol equilibrado requiere de ciertas funciones que permiten mantener el árbol equilibrado, esto es realizado mediante rotaciones como las que se muestran a continuación:
+ 
 #### d.1.3 Splay
+Es un árbol de búsqueda binario con la propiedad adicional de que los elementos a los que se accedió recientemente son de acceso rápido nuevamente. Árbol de extensión.
+Ventajas:
+*
+
+Desventajas:
+*
 #### d.1.4 BTree
 
 ## e. Descripción detallada de los algoritmos desarrollados.
