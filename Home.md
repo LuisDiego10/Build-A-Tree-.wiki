@@ -71,18 +71,35 @@ Ventajas:
 Desventajas:
 * Algunas tareas como la inserción y eliminación son lentas.
 
-[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
-
 El AVL al ser un árbol equilibrado requiere de ciertas funciones que permiten mantener el árbol equilibrado, esto es realizado mediante rotaciones como las que se muestran a continuación:
+
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
  
 #### d.1.3 Splay
-Es un árbol de búsqueda binario con la propiedad adicional de que los elementos a los que se accedió recientemente son de acceso rápido nuevamente. Árbol de extensión.
+Es un árbol de búsqueda binario con la propiedad adicional de que los elementos a los que se accedió recientemente son de acceso rápido nuevamente.
+
 Ventajas:
-*
+*Rendimiento comparable: el rendimiento promedio de casos es tan eficiente como otros árboles. 
+*Pequeña huella de memoria: los árboles Splay no necesitan almacenar ningún dato contable Árbol de extensión. 
 
 Desventajas:
-*
+*Costo de operaciones son elevados.
+
+El Splay es un árbol que al igual que el AVL debe mantenerse equilibrado y esto se realiza a través de rotaciones, en Build-A-Tree además de utilizar las rotaciones anteriores, añade una nueva rotación. En este fragmento de código se observa la función principal del árbol donde se ejecutan las principales operaciones de rotación.
+
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+
 #### d.1.4 BTree
+un árbol B es una estructura de datos de árbol autoequilibrada que mantiene los datos ordenados y permite búsquedas, acceso secuencial, inserciones y eliminaciones en tiempo logarítmico . El árbol B generaliza el árbol de búsqueda binaria , permitiendo nodos con más de dos hijos.
+
+Ventajas:
+*Las operaciones se realizan con mayor rapidez 
+*Minimizan las operaciones en el Disco
+
+Desventajas:
+* Es complejo de implementar
+El árbol B presenta distintas características como 
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 
