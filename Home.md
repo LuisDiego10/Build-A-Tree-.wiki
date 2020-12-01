@@ -41,24 +41,8 @@ Desventaja:
 *Ineficiencia de tiempo y memoria.
 
 Una de las funciones más importantes en los árboles BST es el proceso de inserción ya que por medio de esta se debe cumplir con el principio de los BST. En Build-A-Tree se realizar la inserción a través de una función recursiva de la siguiente manera.
-    `void insertBST(int key){
-        root=insertRecursive(root,key);
-    }
-    Node insertRecursive(Node root,int key){
-        //tree is empty
-        if (root==null){
-            root=new Node(key);
-            return root;
-        }
-        //Traverse Tree
-        if (key<root.key)     //insert in the left subtree
-            root.left=insertRecursive(root.left, key);
-        else if (key>root.key)    //insert in the right subtree
-            root.right=insertRecursive(root.right, key);
-        // return pointer
-        return root;
-    }`
-[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+
+![Insertion BST](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BST%20(Insertion).PNG)
 
 #### d.1.2 AVL
 El árbol AVL es un árbol binario de búsqueda que satisface la condición de estar balanceado.
@@ -73,7 +57,8 @@ Desventajas:
 
 El AVL al ser un árbol equilibrado requiere de ciertas funciones que permiten mantener el árbol equilibrado, esto es realizado mediante rotaciones como las que se muestran a continuación:
 
-[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+![Left Rotate](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/AVL%20(left%20rotate).PNG)
+![Right Rotate ](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/AVL%20(right%20rotate).PNG)
  
 #### d.1.3 Splay
 Es un árbol de búsqueda binario con la propiedad adicional de que los elementos a los que se accedió recientemente son de acceso rápido nuevamente.
@@ -87,10 +72,10 @@ Desventajas:
 
 El Splay es un árbol que al igual que el AVL debe mantenerse equilibrado y esto se realiza a través de rotaciones, en Build-A-Tree además de utilizar las rotaciones anteriores, añade una nueva rotación. En este fragmento de código se observa la función principal del árbol donde se ejecutan las principales operaciones de rotación.
 
-[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+![Principal Funtion SPLAY](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/SPLAY%20(principal).PNG)
 
 #### d.1.4 BTree
-un árbol B es una estructura de datos de árbol autoequilibrada que mantiene los datos ordenados y permite búsquedas, acceso secuencial, inserciones y eliminaciones en tiempo logarítmico . El árbol B generaliza el árbol de búsqueda binaria , permitiendo nodos con más de dos hijos.
+Estructura de datos de árbol autoequilibrada que mantiene los datos ordenados y permite búsquedas, acceso secuencial, inserciones y eliminaciones en tiempo logarítmico . El árbol B generaliza el árbol de búsqueda binaria , permitiendo nodos con más de dos hijos.
 
 Ventajas:
 *Las operaciones se realizan con mayor rapidez 
@@ -98,8 +83,9 @@ Ventajas:
 
 Desventajas:
 * Es complejo de implementar
-El árbol B presenta distintas características como 
-[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/tiposdenodos.png]]
+El árbol B presenta distintas características en cuanto al orden y la cantidad de datos que se almacenan en sus hojas. El siguiente código permite insertar un elemento en una hoja cuando esta se encuentra vacía, misma es utilizada para realizar algunas operaciones de insersión.
+
+![InsertNonFull](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 
