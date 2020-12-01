@@ -83,6 +83,7 @@ Ventajas:
 
 Desventajas:
 * Es complejo de implementar
+
 El árbol B presenta distintas características en cuanto al orden y la cantidad de datos que se almacenan en sus hojas. El siguiente código permite insertar un elemento en una hoja cuando esta se encuentra vacía, misma es utilizada para realizar algunas operaciones de insersión.
 
 ![InsertNonFull](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
