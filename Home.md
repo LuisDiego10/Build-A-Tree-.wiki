@@ -22,6 +22,7 @@ Este trabajo corresponde a un videojuego al estilo de "Super Smash Bros." donde 
 
 
 ## d. Descripción de las estructuras de datos desarrolladas.
+### d.0 
 
 ***
 ### d.1 Árboles
