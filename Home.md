@@ -22,9 +22,6 @@ Este trabajo corresponde a un videojuego al estilo de "Super Smash Bros." donde 
 
 
 ## d. Descripción de las estructuras de datos desarrolladas.
-### d.0 
-
-***
 ### d.1 Árboles
 Los árboles son una de las estructuras de datos no lineales más utilizada. Sirve para representar estructuras de información jerárquicas y direcciones o etiquetas de una manera organizada.
 Las partes que lo corresponden son: raíz, nodos, nodos hijos, nodos padres, nodo hermano, hojas y ramas.
