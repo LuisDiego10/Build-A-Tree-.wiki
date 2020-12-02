@@ -101,7 +101,7 @@ Esta este tipo de patrón presenta distintas ventajas, por ejemplo:
 *Permite mover código de creación de objetos a un lugar del programa, haciendo que el código sea más fácil de mantener. 
 *Principio abierto/cerrado, permite incorporar nuevos tipos de objetos em el programa sin descomponer el código de cliente existente.
 Por estas razones el patrón de diseño "Factory" ya que este se encarga de la serialización y deserialización masiva de datos a través de un método que incorpora el Jackson, además se encarga de la creación de objetos que se transmiten al JSON, también es utilizado para realizar la randomización de las cartas que se almacenan en el deck a través de un algoritmo creado con este objetivo.
- #### e.0.2 Observer
+
 ***
 
 
