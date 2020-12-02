@@ -11,6 +11,8 @@ Este trabajo corresponde a un videojuego al estilo de "Super Smash Bros." donde 
 
 ## b. Diagrama de clases
 
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Build-A-Tree%20%F0%9F%8C%B3_.png]]
+
 ***
 
 
