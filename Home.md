@@ -92,7 +92,16 @@ El árbol B presenta distintas características en cuanto al orden y la cantidad
 ![InsertNonFull](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
 
 ## e. Descripción detallada de los algoritmos desarrollados.
-
+### e.0 Patrones de diseño
+Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Estos identifican problemas en el sistema y proporciona soluciones apropiadas a problemas generales a los que se han enfrentado los desarrolladores durante un largo periodo de tiempo, a través de prueba y error. Estos patrones de diseño se dividen en 3 tipos: Creacionales, Estructurales y de Comportamiento.
+#### e.0.1 Factory Method
+Este patrón de diseño es del tipo creacional que proporciona una interfaz para crear objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán.
+Esta este tipo de patrón presenta distintas ventajas, por ejemplo:
+*Evita un acoplamiento fuerte entre el constructor y los objetos creados.
+*Permite mover código de creación de objetos a un lugar del programa, haciendo que el código sea más fácil de mantener. 
+*Principio abierto/cerrado, permite incorporar nuevos tipos de objetos em el programa sin descomponer el código de cliente existente.
+Por estas razones el patrón de diseño "Factory" ya que este se encarga de la serialización y deserialización masiva de datos a través de un método que incorpora el Jackson, además se encarga de la creación de objetos que se transmiten al JSON, también es utilizado para realizar la randomización de las cartas que se almacenan en el deck a través de un algoritmo creado con este objetivo.
+ #### e.0.2 Observer
 ***
 
 
