@@ -103,7 +103,7 @@ Por estas razones el patrón de diseño "Factory" ya que este se encarga de la s
 
 
 ## f. Implementaciones externas
-###Pygame
+### Pygame
 Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario. Toda la interfaz está creada gracias a Pygame, se utilizan las colisiones, los sprites, eventos, entre otras.
 ### JSON
 Json es una API en Java la cual se utiliza para convertir objetos de Java a Json (una serialización) o también de Json a Java (una deserialización). En esta clase, se representa un tipo de dato simple como lo son los Integers, Strings, Double, entre otros. En esta ocasión, se utiliza para almacenar y extraer los datos de las cartas como su nombre, el costo de maná y su efecto. Algunas ventajas es que es mucho más fácil de leer que XML, se parsea bastante rápido, es muy ligero en las transmisiones, entre otras.
