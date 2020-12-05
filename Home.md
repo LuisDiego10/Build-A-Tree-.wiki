@@ -18,6 +18,8 @@ Este trabajo corresponde a un videojuego al estilo de "Super Smash Bros." donde 
 
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
 
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Diagrama%20de%20arquitectura%20de%20datos.png]]
+
 ***
 
 
