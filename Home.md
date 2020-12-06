@@ -86,12 +86,15 @@ Ventajas:
 Desventajas:
 * Es complejo de implementar
 
-El árbol B presenta distintas características en cuanto al orden y la cantidad de datos que se almacenan en sus hojas. El siguiente código permite insertar un elemento en una hoja cuando esta se encuentra vacía, misma es utilizada para realizar algunas operaciones de insersión.
+El árbol B presenta distintas características en cuanto al orden y la cantidad de datos que se almacenan en sus hojas. El siguiente código permite insertar un elemento en una hoja cuando esta se encuentra vacía, misma es utilizada para realizar algunas operaciones de inserción.
 
 ![InsertNonFull](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
 
 ### d.2 Pygame
-Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario. Toda la interfaz está creada gracias a Pygame, se utilizan las colisiones, los sprites, eventos, entre otras.
+Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario. Algunas implementaciones de pygame en este proyecto fueron:
+
+#### d.2.1 Sprites
+Un sprite es la posibilidad de generar una imagen y agregarla al código. En esta ocasión, los sprites se utilizaron para los personajes y las plataformas.
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 ### e.0 Patrones de diseño
