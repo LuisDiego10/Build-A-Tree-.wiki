@@ -90,6 +90,9 @@ El árbol B presenta distintas características en cuanto al orden y la cantidad
 
 ![InsertNonFull](https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/BTree(InsertNonFull).PNG)
 
+### d.2 Pygame
+Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario. Toda la interfaz está creada gracias a Pygame, se utilizan las colisiones, los sprites, eventos, entre otras.
+
 ## e. Descripción detallada de los algoritmos desarrollados.
 ### e.0 Patrones de diseño
 Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Estos identifican problemas en el sistema y proporciona soluciones apropiadas a problemas generales a los que se han enfrentado los desarrolladores durante un largo periodo de tiempo, a través de prueba y error. Estos patrones de diseño se dividen en 3 tipos: Creacionales, Estructurales y de Comportamiento.
@@ -105,8 +108,6 @@ Por estas razones el patrón de diseño "Factory" ya que este se encarga de la s
 
 
 ## f. Implementaciones externas
-### Pygame
-Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario. Toda la interfaz está creada gracias a Pygame, se utilizan las colisiones, los sprites, eventos, entre otras.
 ### JSON
 Json es una API en Java la cual se utiliza para convertir objetos de Java a Json (una serialización) o también de Json a Java (una deserialización). En esta clase, se representa un tipo de dato simple como lo son los Integers, Strings, Double, entre otros. En esta ocasión, se utiliza para almacenar y extraer los datos de las cartas como su nombre, el costo de maná y su efecto. Algunas ventajas es que es mucho más fácil de leer que XML, se parsea bastante rápido, es muy ligero en las transmisiones, entre otras.
 ### Jackson
@@ -122,4 +123,9 @@ Lucidchart es una herramienta de diagramación que permite colaborar en tiempo r
 
 ## g. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
 
+Durante el desarrollo del proyecto se superaron distintos retos que se interpusieron en el camino, algunos de ellos serían el aprendizaje y la investigación ardua para controlar lo mejor posible las oportunidades que ofrece un lenguaje orientado al desarrollo de videojuegos como lo es pygame, el tener en cuenta la ayuda de las diferentes personas involucradas y tener en consideración el tiempo y el esfuerzo de estas. Otro reto fue la investigación de lo que es pygame en su totalidad, los sprays, los eventos, las rects, entre otras implementaciones, ya que los proyectos anteriormente ejecutados fueron creados en Tkinter, por lo que fue un conocimiento, en su parte, novedoso.
+
+Por supuesto que la gran ejecución de un proyecto verdaderamente extenso llevó a que se tenga un mejor entendimiento a un lenguaje nuevo como lo es python (pygame en otras palabras). Por otro lado, al ser un trabajo en equipo, se aprende a escuchar las ideas que se generan y proponer mejoras en estas, además de comprender y apreciar el esfuerzo que se ha realizado por parte de todos los integrantes del proyecto. 
+
+Estos retos son solo algunos de los muchos que sucedieron en el transcurso de este proyecto, sin embargo, basta con esfuerzo y dedicación para salir adelante y tener un progreso continuo, sacando el tiempo con antelación y entendiendo las responsabilidades de las personas con las que se trabaja. Algunos aspectos a mejorar pudiesen ser; mejorar la eficacia en cuanto a investigación de código se refiere, la implementación del mismo, la organización del tiempo, la expresión de ideas u opiniones que se originen, entre otras muchas otras en las que se pueda aprender de lo hecho y ejecutarlo con una eficacia y organización mejor.
 ***
