@@ -98,21 +98,17 @@ Un sprite es la posibilidad de generar una imagen y agregarla al código. En est
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 ### e.0 Patrones de diseño
-Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Estos identifican problemas en el sistema y proporciona soluciones apropiadas a problemas generales a los que se han enfrentado los desarrolladores durante un largo periodo de tiempo, a través de prueba y error. Estos patrones de diseño se dividen en 3 tipos: Creacionales, Estructurales y de Comportamiento.
-#### e.0.1 Factory Method
-Este patrón de diseño es del tipo creacional que proporciona una interfaz para crear objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán.
-Esta este tipo de patrón presenta distintas ventajas, por ejemplo:
-*Evita un acoplamiento fuerte entre el constructor y los objetos creados.
-*Permite mover código de creación de objetos a un lugar del programa, haciendo que el código sea más fácil de mantener. 
-*Principio abierto/cerrado, permite incorporar nuevos tipos de objetos em el programa sin descomponer el código de cliente existente.
-Por estas razones el patrón de diseño "Factory" ya que este se encarga de la serialización y deserialización masiva de datos a través de un método que incorpora el Jackson, además se encarga de la creación de objetos que se transmiten al JSON, también es utilizado para realizar la randomización de las cartas que se almacenan en el deck a través de un algoritmo creado con este objetivo.
+Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Estos identifican problemas en el sistema y proporciona soluciones apropiadas a problemas generales a los que se han enfrentado los desarrolladores.
+#### e.0.1 Observer
+Consiste en una instancia de un objeto que se mantiene en espera de que suceda una accion y cuando sucede manda un mensaje o realiza una accion en especifico. En Build A Tree esto se ha usado para recibir los mensajes entre servidor y cliente actualizados.
+
 
 ***
 
 
 ## f. Implementaciones externas
 ### JSON
-Json es una API en Java la cual se utiliza para convertir objetos de Java a Json (una serialización) o también de Json a Java (una deserialización). En esta clase, se representa un tipo de dato simple como lo son los Integers, Strings, Double, entre otros. En esta ocasión, se utiliza para almacenar y extraer los datos de las cartas como su nombre, el costo de maná y su efecto. Algunas ventajas es que es mucho más fácil de leer que XML, se parsea bastante rápido, es muy ligero en las transmisiones, entre otras.
+Json es una API en Java la cual se utiliza para convertir objetos de Java a Json (una serialización) o también de Json a Java (una deserialización). En esta clase, se representa un tipo de dato simple como lo son los Integers, Strings, Double, entre otros. Para Build A Tree este se a usado para serializar los objetos a strings y así poder deserealizarlos al pasarlos por los sockets. Algunas ventajas es que es mucho más fácil de leer que XML, se parsea bastante rápido, es muy ligero en las transmisiones, entre otras.
 ### Jackson
 Jackson es una librería java que permite convertir clases a texto JSON y viceversa. Su funcionalidad es muy similar a Json, sin embargo, cuando hay clases hijas, padres, interfaces o poliformismo es más sencillo utilizar Jackson al registrar previamente la jerarquía de clases. Se utiliza para serializar y deserializar la clase que contiene los datos.
 ### Log4J
