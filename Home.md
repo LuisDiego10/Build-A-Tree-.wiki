@@ -112,17 +112,34 @@ Pygame utiliza los objetos Rects para manipular y almacenar áreas rectangulares
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20de%20cambio%20de%20dimensiones.PNG]]
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20de%20cambio%20en%20rects.PNG]]
 
+
 #### d.2.3 Collitions
 Las collitions vienen de la mano con las rects ya que esta función verifica, en este caso, si dos sprites se encuentran en contacto. Se utiliza principalmente para verificar la interacción con los personajes y estos con las plataformas. La siguiente imagen es una representación gráfica de esta función en el código:
 
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20Collide.PNG]]
+
+### d.3 Servidor
+El servidor recibe la información de los tokens y de los poderes, y estos mandan la información según los jugadores logran conseguirlos para así ir formando el árbol y conseguir los puntos del challenge.
+#### d.3.1 Tokens
+Los tokens son creados como también como rects, tiene asignado los diferentes tipos de árboles explicados anteriormente. Para el árbol BST se tiene el token en forma de rombo, para el splay es un triángulo, para el BTree es un cuadrado y por último para el AVL es un círculo. Los tokens están conectados directamente con el servidor, el cual recibe toda la información de estos para formar los árboles y lograr los challenges.
+He aquí la clase que se encarga de de la creación de estos:
+
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20de%20Clase%20de%20Tokens.PNG]]
+
+#### d.3.2 Poderes
+Los poderes son creados asimismo como rects, cada poder tiene una distinta acción, como el force push que hace que el contrincante se desplace al costado, presionando la tecla correspondiente al poder. Por ejemplo: 
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20poderes.PNG]]
+
+
+
+
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 ### e.0 Patrones de diseño
 Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Estos identifican problemas en el sistema y proporciona soluciones apropiadas a problemas generales a los que se han enfrentado los desarrolladores.
 #### e.0.1 Observer
 Consiste en una instancia de un objeto que se mantiene en espera de que suceda una acción y cuando sucede manda un mensaje o realiza una acción en especifico. En Build A Tree esto se ha usado para recibir los mensajes entre servidor y cliente actualizados.
-#### e.0.2 Movimiento de personajes
+### e.0.2 Movimiento de personajes
 El movimiento de personajes se realiza gracias a un algoritmo, el cual cual detecta la tecla oprimida y ejecuta la acción que se le haya asignado. Por ejemplo en la siguiente imagen:
 
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20eventos.PNG]]
