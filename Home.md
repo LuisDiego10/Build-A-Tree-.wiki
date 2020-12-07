@@ -121,7 +121,13 @@ Las collitions vienen de la mano con las rects ya que esta función verifica, en
 ### e.0 Patrones de diseño
 Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces. Estos identifican problemas en el sistema y proporciona soluciones apropiadas a problemas generales a los que se han enfrentado los desarrolladores.
 #### e.0.1 Observer
-Consiste en una instancia de un objeto que se mantiene en espera de que suceda una accion y cuando sucede manda un mensaje o realiza una accion en especifico. En Build A Tree esto se ha usado para recibir los mensajes entre servidor y cliente actualizados.
+Consiste en una instancia de un objeto que se mantiene en espera de que suceda una acción y cuando sucede manda un mensaje o realiza una acción en especifico. En Build A Tree esto se ha usado para recibir los mensajes entre servidor y cliente actualizados.
+#### e.0.2 Movimiento de personajes
+El movimiento de personajes se realiza gracias a un algoritmo, el cual cual detecta la tecla oprimida y ejecuta la acción que se le haya asignado. Por ejemplo en la siguiente imagen:
+
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20eventos.PNG]]
+
+Como se puede observar, hay teclas que tienen su función específica, como la "a" que mueve al player 2 hacia la izquierda.
 
 
 ***
