@@ -102,17 +102,17 @@ Las imágenes que se utilizaron para la implementación de los personajes son la
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/src/main/python/Interface/Player2.png]]
 
 
-#### Plataformas
+##### Plataformas
 Para las plataformas, se utiliza una sola imagen repartida por el escenario, la cual es la siguiente:
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/src/main/python/Interface/Plataforma.png]]
 
-### d.2.2 Rects
+#### d.2.2 Rects
 Pygame utiliza los objetos Rects para manipular y almacenar áreas rectangulares. Estas se pueden crear con la combinación con valores como top, bottom, width o height. Las Rects se le asignó a los sprites para modificar las dimensiones, las coordenadas y detectar las colisiones de los sprites, como se muestra a continuación:
 
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20de%20cambio%20de%20dimensiones.PNG]]
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20de%20cambio%20en%20rects.PNG]]
 
-### d.2.3 Collitions
+#### d.2.3 Collitions
 Las collitions vienen de la mano con las rects ya que esta función verifica, en este caso, si dos sprites se encuentran en contacto. Se utiliza principalmente para verificar la interacción con los personajes y estos con las plataformas. La siguiente imagen es una representación gráfica de esta función en el código:
 
 [[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/Wiki/Ejemplo%20Collide.PNG]]
