@@ -94,7 +94,12 @@ El árbol B presenta distintas características en cuanto al orden y la cantidad
 Pygame es un conjunto de módulos de Python, que permite la creación de videojuegos en dos dimensiones de una manera sencilla. Orientado al manejo de sprites, y se puede prototipar y desarrollar rápidamente. También se puede utilizar para crear programas multimedia o interfaces gráficas de usuario. Algunas implementaciones de pygame en este proyecto fueron:
 
 #### d.2.1 Sprites
-Un sprite es la posibilidad de generar una imagen y agregarla al código. En esta ocasión, los sprites se utilizaron para los personajes y las plataformas.
+Un sprite es la posibilidad de generar una imagen y agregarla al código. En esta ocasión, los sprites se utilizaron para los personajes y las plataformas. 
+##### Personajes
+Las imágenes que se utilizaron para la implementación de los personajes son las siguientes:
+
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/src/main/python/Interface/Player1.png]]
+[[https://github.com/LuisDiego10/Build-A-Tree-/blob/main/src/main/python/Interface/Player2.png]]
 
 ## e. Descripción detallada de los algoritmos desarrollados.
 ### e.0 Patrones de diseño
